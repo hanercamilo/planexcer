@@ -1,6 +1,6 @@
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;logo-planexcer.svg&quot; alt=&quot;PlanExcer Logo&quot; width=&quot;110&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="logo-planexcer.svg" alt="PlanExcer Logo" width="110" />
+</p>
 
 # PlanExcer — Conversor Bidireccional TXT ↔ Excel (Siesa UNOEE)
 
@@ -85,11 +85,11 @@ Si quieres contribuir, abre un issue o envía un pull request con cambios claros
 
 ## Patrocina
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://www.buymeacoffee.com/milacho&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
-    &lt;img alt=&quot;Buy Me a Coffee&quot; src=&quot;https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=milacho&amp;button_colour=ffdd00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff&quot;&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://www.buymeacoffee.com/milacho" target="_blank" rel="noopener">
+    <img alt="Buy Me a Coffee" src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=milacho&amp;button_colour=ffdd00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff">
+  </a>
+</p>
 
 ---
 
@@ -99,4 +99,4 @@ Este proyecto está disponible bajo la licencia que el autor prefiera. Agrega un
 
 ---
 
-&lt;p align=&quot;center&quot;&gt;Desarrollado con ❤️ por Milacho&lt;/p&gt;
+<p align="center">Desarrollado con ❤️ por Milacho</p>
