@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo-planexcer.svg" alt="PlanExcer Logo" width="110" />
+  <img src="logo_planexcer.svg" alt="PlanExcer Logo" width="110" />
 </p>
 
 # PlanExcer — Conversor Bidireccional TXT ↔ Excel (Siesa UNOEE)
